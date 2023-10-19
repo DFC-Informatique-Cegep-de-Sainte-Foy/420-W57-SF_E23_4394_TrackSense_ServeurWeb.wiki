@@ -20,7 +20,7 @@ Il y a une possibilité d'héberger votre serveur API et votre base de données 
         > ![docker-compose](./Documentation/images/Docker-compose_up_1.PNG)
     1. Docker va ensuite créer les containers : votre application Web et votre base de données
         > ![docker-compose](./Documentation/images/Docker-compose_up_2.PNG)
-1. Vérifer que tout fonctionne avec la commande `docker-compose ps`. Le status des containers doit être à `up`.
+1. Vérifer que tout fonctionne avec la commande `docker-compose ps`. Le statut devrait indiquer `Up`
     > ![script sql](./Documentation/images/Docker-compose_ps.PNG)
 1. Lancer votre navigateur et entrer l'url suivante : `localhost/swagger`
     > ![script sql](./Documentation/images/Browser_swagger.PNG)
