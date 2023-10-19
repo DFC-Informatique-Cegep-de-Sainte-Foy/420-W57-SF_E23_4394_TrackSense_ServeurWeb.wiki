@@ -20,9 +20,9 @@ Il y a une possibilité d'héberger votre serveur API et votre base de données 
         > ![docker-compose](./Documentation/images/Docker-compose_up_1.PNG)
     1. Docker va ensuite créer les containers : votre application Web et votre base de données
         > ![docker-compose](./Documentation/images/Docker-compose_up_2.PNG)
-1. Vérifer que tout fonctionne avec la commande `docker-compose ps`. Le statut devrait indiquer `Up`
+1. Vérifer que tout fonctionne avec la commande `docker-compose ps`. Le statut devrait indiquer `Up`.
     > ![script sql](./Documentation/images/Docker-compose_ps.PNG)
-1. Lancer votre navigateur et entrer l'url suivante : `localhost/swagger`
+1. Lancer votre navigateur et entrer l'url suivante : `localhost/swagger`.
     > ![script sql](./Documentation/images/Browser_swagger.PNG)
 1. Vos serveurs fonctionnent !
 1. Vous pouvez maintenant récupérer l'adresse ip de votre ordinateur et mettre à jour votre application mobile (procédure [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/wiki/Manuel-d'utilisation#param%C3%A8tres)).
