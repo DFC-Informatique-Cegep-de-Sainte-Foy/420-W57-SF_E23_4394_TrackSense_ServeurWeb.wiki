@@ -17,7 +17,7 @@ Dans ce projet, nous hébergeons le serveur et la base de données sur https://w
 ### Étapes
 
 1. Créer un compte sur https://www.smarterasp.net. Après vous être connecté au site, clique sur button Try now:
-![Activation](./)
+![Activation](./Documentation/images/1.activation.png)
 
 2. Vous serez diirrigé vers la page Hostings info, après avoir rempli le formulaire, cliquez **Next**
 ![Hostings info](./Documentation/images/2.hostingInfo.png)
