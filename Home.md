@@ -7,14 +7,14 @@ Dans cette page, vous trouverez la procédure pour héberger votre serveur et vo
 - Un compte sur [SmarterASP.NET](https://www.smarterasp.net/)
 - Visual Studio 2019 ou plus
 
-## Hébergement du serveur et base de données en ligne
+## Hébergement du serveur
 Dans ce projet, nous hébergeons le serveur et la base de données sur https://www.smarterasp.net , pour les principales raisons suivantes:
 
 - Essai gratuit de 60 jours
 - SSL gratuit
 - Pas de carte de crédit nécessaire
 ---
-### Étapes de l'hébergement
+### Étapes
 
 1. Créer un compte sur https://www.smarterasp.net. Après vous être connecté au site, clique sur button Try now:
 ![Activation](./)
