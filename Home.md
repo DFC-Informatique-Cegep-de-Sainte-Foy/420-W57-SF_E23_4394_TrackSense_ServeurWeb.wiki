@@ -23,7 +23,7 @@ Dans ce projet, nous hébergeons le serveur et la base de données sur https://w
 ![Hostings info](./Documentation/images/2.hostingInfo.png)
 
 3. et puis cliquez **Soumettre**
-![Soumettre](./Documentation/images/3.Soumettre.png)
+![Soumettre](./Documentation/images/3.soumettre.png)
 
 4. Vous devez attendre du 1 à 3 miniutes avant que votre hébergement soit prêt.
 ![Attente](./Documentation/images/4.HosingStart.png)
