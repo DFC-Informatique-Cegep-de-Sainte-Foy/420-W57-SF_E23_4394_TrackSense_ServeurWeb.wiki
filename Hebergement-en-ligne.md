@@ -59,3 +59,8 @@ Dans ce projet, nous hébergeons le serveur et la base de données sur https://w
 ![Import Profile](./Documentation/images/14.ImportProfile.png)
  
 15. Vous pouvez maintenant publier votre serveur sur l'hébergement.
+
+1. Lorsque vous aurez installé l'application mobile, vous pourrez 
+la mettre à jour avec l'url de votre serveur (procédure [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/wiki/Manuel-d'utilisation#modifier-le-lien-de-lapi)).
+
+1. Vous pouvez passer à la suite [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/wiki#4-application-mobile).
