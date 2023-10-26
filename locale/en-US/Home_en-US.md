@@ -1,6 +1,5 @@
+Welcome to the process of hosting your TrackSense servers!
 
-Bienvenue dans le processus pour héberger vos serveurs TrackSense !
-
-Il existe deux façons de procéder :
-- En ligne en suivant les instructions [ici](./Hebergement-en-ligne_en-US)
-- En local en suivant les instructions [ici](./Hebergement-en-local_en-US)
+There are two ways to proceed:
+- Online by following the instructions [here](./Hebergement-en-ligne_en-US)
+- Locally by following the instructions [here](./Hebergement-en-local_en-US)

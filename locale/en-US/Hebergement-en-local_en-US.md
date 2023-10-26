@@ -1,35 +1,32 @@
-Il y a une possibilité d'héberger votre serveur API et votre base de données chez vous. Pour cela, vous pouvez suivre les étapes qui suivent.
+## Required Hardware
 
-## Matériel nécessaire
+- A computer that is always on (Windows 10 minimum, Linux, or Mac)
+- Docker: [Installation Procedure](https://docs.docker.com/engine/install/)
+- Internet access
 
-- un ordinateur toujours allumé (Windows 10 minimum, Linux ou Mac)
-- Docker : [Procédure d'installation](https://docs.docker.com/engine/install/)
-- Accès internet
+## Steps
 
-## Étapes
-
-1. Créer un répertoire dans votre ordinateur.
-2. Télécharger le fichier docker-compose.yaml disponible [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_ServeurWeb/blob/main/docker-compose.yaml) et le mettre dans le dossier.
+1. Create a directory on your computer.
+2. Download the docker-compose.yaml file available [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_ServeurWeb/blob/main/docker-compose.yaml) and place it in the directory.
     > ![docker-compose](./Documentation/images/Download_docker-compose.PNG)
-3. Télécharger le script sql disponible [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_BD/blob/main/src/script_MySQL.sql) et le mettre dans le dossier.
-    > ![script sql](./Documentation/images/Download_script_sql.PNG)
-4. Vérifier que Docker est en cours d'exécution.
-5. Ouvrir un terminal dans le répertoire créé.
-6. Exécuter la commande suivante : `docker-compose up -d`.
-    1. Docker va télécharger les images nécessaires
+3. Download the SQL script available [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_BD/blob/main/src/script_MySQL.sql) and place it in the directory.
+    > ![SQL script](./Documentation/images/Download_script_sql.PNG)
+4. Verify that Docker is running.
+5. Open a terminal in the created directory.
+6. Execute the following command: `docker-compose up -d`.
+    1. Docker will download the necessary images.
         > ![docker-compose](./Documentation/images/Docker-compose_up_1.PNG)
-    2. Docker va ensuite créer les containers : votre application Web et votre base de données
+    2. Docker will then create the containers: your web application and your database.
         > ![docker-compose](./Documentation/images/Docker-compose_up_2.PNG)
-7. Vérifer que tout fonctionne avec la commande `docker-compose ps`. Le statut devrait indiquer `Up`.
-    > ![script sql](./Documentation/images/Docker-compose_ps.PNG)
-8. Lancer votre navigateur et entrer l'url suivante : `localhost/swagger`.
-    > ![script sql](./Documentation/images/Browser_swagger.PNG)
-9. Vos serveurs fonctionnent !
-10. Vous pouvez maintenant récupérer l'adresse ip de votre ordinateur. Utilisez la commande `ipconfig` dans un terminal si vous êtes sur Windows. Sur Linux, vous pouvez utiliser la commande `ifconfig`. Lorsque vous aurez installé l'application mobile, vous pourrez 
-la mettre à jour avec votre adresse ip (procédure [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/wiki/User-Manual_en-US#modifier-le-lien-de-lapi)).
-11. !! ATTENTION !! Votre serveur n'est accessible que depuis le réseau où se trouve votre ordinateur. Pour le rendre accessible depuis l'extérieur, vous pouvez utiliser un service tel que [ZeroTier](https://www.zerotier.com/download/).
-12. Vous pouvez passer à la suite [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/wiki/Home_en-US#4-application-mobile_en-US).
+7. Verify that everything is working with the `docker-compose ps` command. The status should show as `Up`.
+    > ![SQL script](./Documentation/images/Docker-compose_ps.PNG)
+8. Open your browser and enter the following URL: `localhost/swagger`.
+    > ![SQL script](./Documentation/images/Browser_swagger.PNG)
+9. Your servers are up and running!
+10. You can now retrieve your computer's IP address. Use the `ipconfig` command in a terminal if you are on Windows. On Linux, you can use the `ifconfig` command. Once you have installed the mobile application, you can update it with your IP address (procedure [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/wiki/User-Manual_en-US#modifier-le-lien-de-lapi)).
+11. !! ATTENTION !! Your server is only accessible from the network where your computer is located. To make it accessible from outside, you can use a service like [ZeroTier](https://www.zerotier.com/download/).
+12. You can proceed to the next step [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/wiki/Home_en-US#4-application-mobile_en-US).
 
-## Dépannage
+## Troubleshooting
 
-- Si vous devez relancer vos serveurs, retourner dans le répertoire où se situe vos fichiers `docker-compose.yaml` et `script_MySQL.sql`, ouvrir un terminal et exécuter la commande `docker-compose up -d`.
+- If you need to restart your servers, return to the directory where your docker-compose.yaml and script_MySQL.sql files are located, open a terminal, and execute the `docker-compose up -d` command.

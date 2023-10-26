@@ -1,66 +1,65 @@
-Dans cette page, vous trouverez la procédure pour héberger votre serveur et votre base de données en ligne
+I've created a Markdown file with the translation of your document. The links have not been modified. Here's the translated content:
 
-## Matériel requis
+## Required Hardware
 
-- Un ordinateur avec Windows 10 ou plus
-- Un accès internet
-- Un compte sur [SmarterASP.NET](https://www.smarterasp.net/)
-- Visual Studio 2019 ou plus
+- A computer with Windows 10 or later
+- Internet access
+- An account on [SmarterASP.NET](https://www.smarterasp.net/)
+- Visual Studio 2019 or later
 
-## Hébergement du serveur
-Dans ce projet, nous hébergeons le serveur et la base de données sur https://www.smarterasp.net , pour les principales raisons suivantes:
+## Hosting the Server
 
-- Essai gratuit de 60 jours
-- SSL gratuit
-- Pas de carte de crédit nécessaire
+In this project, we host the server and database on https://www.smarterasp.net for the following primary reasons:
+
+- 60 days of free trial
+- Free SSL
+- No credit card required
 ---
-### Étapes
+### Steps
 
-1. Créer un compte sur https://www.smarterasp.net. Après vous être connecté au site, clique sur button Try now:
+1. Create an account on https://www.smarterasp.net. After logging in to the site, click the "Try now" button:
 ![Activation](./Documentation/images/1.activation.png)
 
-2. Vous serez diirrigé vers la page Hostings info, après avoir rempli le formulaire, cliquez **Next**
+2. You will be directed to the Hosting info page. After filling out the form, click "Next":
 ![Hostings info](./Documentation/images/2.hostingInfo.png)
 
-3. et puis cliquez **Soumettre**
-![Soumettre](./Documentation/images/3.soumettre.png)
+3. Then click "Submit":
+![Submit](./Documentation/images/3.soumettre.png)
 
-4. Vous devez attendre du 1 à 3 miniutes avant que votre hébergement soit prêt.
-![Attente](./Documentation/images/4.HosingStart.png)
+4. You may need to wait 1 to 3 minutes for your hosting to be ready.
+![Waiting](./Documentation/images/4.HosingStart.png)
 
-5. Lorsque l'hébergement sera prêt vous verrez la page ci-dessous, vous cliquerez sur la boutton **connection CP**
+5. When the hosting is ready, you will see the page below. Click the "Connection CP" button:
 ![Connection CP](./Documentation/images/5.ConnectionCP.png)
 
-6. Nous allons maintenant devoir récupérer les paramètres du site Web qui seront utilisés pour que Visual Studio publie le serveur sur l'hébergement. Vous devrez cliquer sur la petite flèche (étape 1) puis cliquer sur le bouton « Get Publish Setting »
+6. Now we need to get the website parameters that will be used for Visual Studio to publish the server to the hosting. Click the small arrow (step 1), then click the "Get Publish Setting" button:
 ![Get Publish Setting](./Documentation/images/6.GetPublishSetting.png)
 
-7. Vous devez saugarchez ce fichier .Publish Settings dans votre ordinateur.
+7. Save this .Publish Settings file to your computer:
 ![Save Publish Setting](./Documentation/images/7.SavePublishSetting.png)
 
-8. Parce que notre site Web a besoin d'une base de données. SmarterASP.net nous propose deux options: MySQL et SQLServer. Dans ce projet nous choisissons MySQL. Donc, vous suivez ces étapes
+8. Because our website needs a database, SmarterASP.net offers two options: MySQL and SQL Server. In this project, we choose MySQL. Follow these steps:
 ![MySQL](./Documentation/images/8.MySQL.png)
 
-9. Puis vous cliquez Ajouter une base de données:
+9. Then click "Add Database":
 ![Add Database](./Documentation/images/9.AddDatabase.png)
 
-10. Choisissez nom de la base de données et mot de passe et cliquez soumettre:
+10. Choose a database name and password, then click "Submit":
 ![Set name Database](./Documentation/images/10.setNameDatabase.png)
 
-11. Vous allez voir la page suivante qui vous dire ce que la base de données a été créée avec succès.
+11. You will see the following page, which confirms that the database has been created successfully:
 ![Database created](./Documentation/images/11.DatabaseCreated.png)
 
-12. Vous retrouverez les chaînes de connexion en cliquant sur le petit bouton (bouton 1).
+12. Retrieve the connection strings by clicking the small button (button 1):
 ![Connection String](./Documentation/images/12.ConnectionString.png)
 
-13. Prenez une note de la chaîne de connexion et mettez à jour : connectionStrings dans fichier appsettings.json dans Visual Studio. Oubliez pas de mettre à jour **YOUR_DB_PASSWORD** par votre mot de passe de la base de données que vous avez créé dans étape 10.
+13. Make a note of the connection string and update the `connectionStrings` in the `appsettings.json` file in Visual Studio. Don't forget to replace **YOUR_DB_PASSWORD** with the password for the database you created in step 10.
 
-
-14. Ouvrez votre solution avec Visual studio, et la publier avec option Import Profile et sélectionez le fichier .publishSettings que vous avez saugardez dans étape 7.
+14. Open your solution in Visual Studio and publish it using the "Import Profile" option, selecting the .publishSettings file you saved in step 7:
 ![Import Profile](./Documentation/images/14.ImportProfile.png)
- 
-15. Vous pouvez maintenant publier votre serveur sur l'hébergement.
 
-16. Lorsque vous aurez installé l'application mobile, vous pourrez 
-la mettre à jour avec l'url de votre serveur (procédure [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/wiki/User-Manual_en-US#modifier-le-lien-de-lapi)).
+15. You can now publish your server to the hosting.
 
-17. Vous pouvez passer à la suite [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/wiki/Home_en-US#4-application-mobile).
+16. Once you have installed the mobile application, you can update it with the URL of your server (procedure [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/wiki/User-Manual#modifier-le-lien-de-lapi)).
+
+17. You can proceed to the next step [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/wiki/Home#4-application-mobile).
