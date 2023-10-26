@@ -1,4 +1,4 @@
-| [![fr-CA](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/fr.png)](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_ServeurWeb/wiki/Home) | [![en-US](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_ServeurWeb/wiki/Home_en-US) |
+| [![fr-CA](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/fr.png)](./Home) | [![en-US](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](./Home_en-US) |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
 
