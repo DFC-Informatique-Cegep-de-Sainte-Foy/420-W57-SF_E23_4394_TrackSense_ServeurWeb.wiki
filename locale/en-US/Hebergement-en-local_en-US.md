@@ -26,9 +26,9 @@ Il y a une possibilité d'héberger votre serveur API et votre base de données 
     > ![script sql](./Documentation/images/Browser_swagger.PNG)
 1. Vos serveurs fonctionnent !
 1. Vous pouvez maintenant récupérer l'adresse ip de votre ordinateur. Utilisez la commande `ipconfig` dans un terminal si vous êtes sur Windows. Sur Linux, vous pouvez utiliser la commande `ifconfig`. Lorsque vous aurez installé l'application mobile, vous pourrez 
-la mettre à jour avec votre adresse ip (procédure [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/wiki/Manuel-d'utilisation#modifier-le-lien-de-lapi)).
+la mettre à jour avec votre adresse ip (procédure [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/wiki/Manuel-d'utilisation_en-US#modifier-le-lien-de-lapi)).
 1. !! ATTENTION !! Votre serveur n'est accessible que depuis le réseau où se trouve votre ordinateur. Pour le rendre accessible depuis l'extérieur, vous pouvez utiliser un service tel que [ZeroTier](https://www.zerotier.com/download/).
-1. Vous pouvez passer à la suite [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/wiki#4-application-mobile).
+1. Vous pouvez passer à la suite [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/wiki#4-application-mobile_en-US).
 
 ## Dépannage
 
