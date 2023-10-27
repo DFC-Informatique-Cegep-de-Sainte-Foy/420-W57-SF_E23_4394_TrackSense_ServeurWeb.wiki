@@ -1,4 +1,4 @@
-I've created a Markdown file with the translation of your document. The links have not been modified. Here's the translated content:
+On this page, you will find the procedure to host your server and your database online.
 
 ## Required Hardware
 
@@ -60,6 +60,6 @@ In this project, we host the server and database on https://www.smarterasp.net f
 
 15. You can now publish your server to the hosting.
 
-16. Once you have installed the mobile application, you can update it with the URL of your server (procedure [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/wiki/User-Manual#modifier-le-lien-de-lapi)).
+16. Once you have installed the mobile application, you can update it with the URL of your server (procedure [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/wiki/User-Manual#edit-the-api-link)).
 
-17. You can proceed to the next step [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/wiki/Home#4-application-mobile).
+17. You can proceed to the next step [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/wiki/Home#4-mobile-application).

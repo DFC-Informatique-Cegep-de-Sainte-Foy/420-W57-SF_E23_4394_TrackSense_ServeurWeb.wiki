@@ -1,3 +1,5 @@
+There is a possibility to host your API server and your database on your own. To do this, you can follow the following steps.
+
 ## Required Hardware
 
 - A computer that is always on (Windows 10 minimum, Linux, or Mac)
@@ -23,9 +25,9 @@
 8. Open your browser and enter the following URL: `localhost/swagger`.
     > ![SQL script](./Documentation/images/Browser_swagger.PNG)
 9. Your servers are up and running!
-10. You can now retrieve your computer's IP address. Use the `ipconfig` command in a terminal if you are on Windows. On Linux, you can use the `ifconfig` command. Once you have installed the mobile application, you can update it with your IP address (procedure [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/wiki/User-Manual_en-US#modifier-le-lien-de-lapi)).
+10. You can now retrieve your computer's IP address. Use the `ipconfig` command in a terminal if you are on Windows. On Linux, you can use the `ifconfig` command. Once you have installed the mobile application, you can update it with your IP address (procedure [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/wiki/User-Manual_en-US#edit-the-api-link)).
 11. !! ATTENTION !! Your server is only accessible from the network where your computer is located. To make it accessible from outside, you can use a service like [ZeroTier](https://www.zerotier.com/download/).
-12. You can proceed to the next step [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/wiki/Home_en-US#4-application-mobile_en-US).
+12. You can proceed to the next step [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/wiki/Home_en-US#4-mobile-application).
 
 ## Troubleshooting
 
