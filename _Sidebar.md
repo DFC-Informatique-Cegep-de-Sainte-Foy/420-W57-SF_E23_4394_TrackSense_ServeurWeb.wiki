@@ -14,7 +14,7 @@
 ## 👨‍🏫 TrackSense App. Embarqué
 
 * **[🏡 Accueil](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppEmbarque/wiki/Home)**
-* **[📝 Manuel utilisateur](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppEmbarque/wiki/User-Manual)**
+<!-- * **[📝 Manuel utilisateur](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppEmbarque/wiki/User-Manual)** -->
 * **[🧩 Diagrammes](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppEmbarque/wiki/Diagrammes)**
 * **[💬 Fonctionnement du BLE](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppEmbarque/wiki/Fonctionnement-du-BLE)**
 * **[📡 Service et caractéristiques](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppEmbarque/wiki/Services-et-caract%C3%A9ristiques)**
