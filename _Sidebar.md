@@ -13,27 +13,27 @@
 
 ## 👨‍🏫 TrackSense App. Embarqué
 
-* **[🏡 Accueil](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppEmbarque/wiki/Home)**
-* **[🧩 Diagrammes](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppEmbarque/wiki/Diagrammes)**
-* **[💬 Fonctionnement du BLE](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppEmbarque/wiki/Fonctionnement-du-BLE)**
-* **[📡 Service et caractéristiques](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppEmbarque/wiki/Services-et-caract%C3%A9ristiques)**
+* **[🏡 Accueil](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_TrackSense_AppEmbarque/wiki/Home)**
+* **[🧩 Diagrammes](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_TrackSense_AppEmbarque/wiki/Diagrammes)**
+* **[💬 Fonctionnement du BLE](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_TrackSense_AppEmbarque/wiki/Fonctionnement-du-BLE)**
+* **[📡 Service et caractéristiques](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_TrackSense_AppEmbarque/wiki/Services-et-caract%C3%A9ristiques)**
 
 
 ## 👨‍🏫 TrackSense App. Mobile
 
-* **[🏡 Accueil](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/wiki/Home)**
-* **[📝 Manuel utilisateur](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/wiki/User-Manual)**
-* **[🧩 Diagrammes](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/wiki/Diagrammes)**
+* **[🏡 Accueil](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_TrackSense_AppMobile/wiki/Home)**
+* **[📝 Manuel utilisateur](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_TrackSense_AppMobile/wiki/User-Manual)**
+* **[🧩 Diagrammes](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_TrackSense_AppMobile/wiki/Diagrammes)**
 
 
 ## 👨‍🏫 TrackSense ServeurWeb
 
-* **[🏡 Accueil](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_ServeurWeb/wiki/Home)**
-* **[📡 Description API](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_ServeurWeb/wiki/Description-API)**
-* **[🔄 Hébergement en ligne](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_ServeurWeb/wiki/Hebergement-en-ligne)**
-* **[🐳 Hébergement en local](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_ServeurWeb/wiki/Hebergement-en-local)**
+* **[🏡 Accueil](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_TrackSense_ServeurWeb/wiki/Home)**
+* **[📡 Description API](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_TrackSense_ServeurWeb/wiki/Description-API)**
+* **[🔄 Hébergement en ligne](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_TrackSense_ServeurWeb/wiki/Hebergement-en-ligne)**
+* **[🐳 Hébergement en local](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_TrackSense_ServeurWeb/wiki/Hebergement-en-local)**
 
 
 ## 👨‍🏫 TrackSense BD
 
-* **[🏡 Accueil](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_BD/wiki/Home)**
+* **[🏡 Accueil](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_TrackSense_BD/wiki/Home)**

@@ -60,6 +60,6 @@ In this project, we host the server and database on https://www.smarterasp.net f
 
 15. You can now publish your server to the hosting.
 
-16. Once you have installed the mobile application, you can update it with the URL of your server (procedure [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/wiki/User-Manual_en-US#edit-the-api-link)).
+16. Once you have installed the mobile application, you can update it with the URL of your server (procedure [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_TrackSense_AppMobile/wiki/User-Manual_en-US#edit-the-api-link)).
 
 17. You can proceed to the next step [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/wiki/Home_en-US#4-mobile-application).
